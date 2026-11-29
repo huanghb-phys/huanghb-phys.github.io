@@ -1,2 +1,5 @@
 # Keep local scratch files out of the public repository
 script.txt
+*.aux
+*.log
+*.out
